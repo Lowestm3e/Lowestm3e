@@ -1,17 +1,17 @@
 {
- "key": "c22e043b",
+ "key": "429b5c2",
  "stars": 2,
- "contributions": 98,
+ "contributions": 100,
  "repos": 7,
  "followers": 0,
  "languages": [
   [
-   "CSS",
-   42608
+   "Astro",
+   78912
   ],
   [
-   "Astro",
-   39611
+   "CSS",
+   67551
   ],
   [
    "Kotlin",
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 5,
     "day": 18,
     "today": true
    },
@@ -155,7 +155,7 @@
    "text": "A Pokémon TCG companion for scanning cards, tracking collections, exploring market prices and discovering insights, built with Material 3 Expressive.",
    "fork": false,
    "stars": 1,
-   "language": "CSS",
+   "language": "Astro",
    "topics": []
   }
  ],
@@ -166,7 +166,7 @@
    "text": "A Pokémon TCG companion for scanning cards, tracking collections, exploring market prices and discovering insights, built with Material 3 Expressive.",
    "fork": false,
    "stars": 1,
-   "language": "CSS",
+   "language": "Astro",
    "topics": []
   },
   {
