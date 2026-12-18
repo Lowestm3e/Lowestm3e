@@ -1,0 +1,227 @@
+{
+ "key": "c22e043b",
+ "stars": 2,
+ "contributions": 98,
+ "repos": 7,
+ "followers": 0,
+ "languages": [
+  [
+   "CSS",
+   42608
+  ],
+  [
+   "Astro",
+   39611
+  ],
+  [
+   "Kotlin",
+   15058
+  ],
+  [
+   "HTML",
+   777
+  ],
+  [
+   "JavaScript",
+   281
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 18,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 12
+ },
+ "pins": [
+  {
+   "name": "Somnia",
+   "url": "https://github.com/Lowestm3e/Somnia",
+   "text": "A thoughtful, privacy-first sleep tracker for Android. Built with Kotlin and Jetpack Compose, featuring a fluid Material 3 Expressive design that keeps your data strictly on your device.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "PokeValue-Web",
+   "url": "https://github.com/Lowestm3e/PokeValue-Web",
+   "text": "A Pokémon TCG companion for scanning cards, tracking collections, exploring market prices and discovering insights, built with Material 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "PokeValue-Web",
+   "url": "https://github.com/Lowestm3e/PokeValue-Web",
+   "text": "A Pokémon TCG companion for scanning cards, tracking collections, exploring market prices and discovering insights, built with Material 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Somnia",
+   "url": "https://github.com/Lowestm3e/Somnia",
+   "text": "A thoughtful, privacy-first sleep tracker for Android. Built with Kotlin and Jetpack Compose, featuring a fluid Material 3 Expressive design that keeps your data strictly on your device.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Lowestm3e",
+   "url": "https://github.com/Lowestm3e/Lowestm3e",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Forma",
+   "url": "https://github.com/Lowestm3e/Forma",
+   "text": "A modern, Material 3-inspired school management platform for student records, attendance, timetables, behaviour tracking and school administration.",
+   "fork": false,
+   "stars": 0,
+   "language": "Astro",
+   "topics": []
+  },
+  {
+   "name": "DuoGuide",
+   "url": "https://github.com/Lowestm3e/DuoGuide",
+   "text": "\"A lightweight starter website built with HTML.\"",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "PokeValue-Android",
+   "url": "https://github.com/Lowestm3e/PokeValue-Android",
+   "text": "PokéValue is a Pokémon card collection tracking application designed to help collectors manage their collections, track card values and explore collection insights, all through a modern Material 3 Expressive experience.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Somnia-Watch",
+   "url": "https://github.com/Lowestm3e/Somnia-Watch",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}

@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Lowestm3e/PokeValue-Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pokevalue-web-dark.svg"><img src="assets/project-pokevalue-web-light.svg" width="49%" alt="PokeValue-Web"></picture></a>&nbsp;<a href="https://github.com/Lowestm3e/Somnia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-somnia-dark.svg"><img src="assets/project-somnia-light.svg" width="49%" alt="Somnia"></picture></a>
-
-<a href="https://github.com/Lowestm3e/Forma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-forma-dark.svg"><img src="assets/project-forma-light.svg" width="49%" alt="Forma"></picture></a>&nbsp;<a href="https://github.com/Lowestm3e/DuoGuide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-duoguide-dark.svg"><img src="assets/project-duoguide-light.svg" width="49%" alt="DuoGuide"></picture></a>
+<a href="https://github.com/Lowestm3e/Somnia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-somnia-dark.svg"><img src="assets/project-somnia-light.svg" width="49%" alt="Somnia"></picture></a>&nbsp;<a href="https://github.com/Lowestm3e/PokeValue-Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pokevalue-web-dark.svg"><img src="assets/project-pokevalue-web-light.svg" width="49%" alt="PokeValue-Web"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
